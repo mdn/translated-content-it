@@ -17,6 +17,11 @@ Ensure that the translation is accurate, preserves technical terminology, and fo
 
    - Prefer Italian textbook language over formal language ("lei") and informal language ("tu").
      For example: "aiutare lo sviluppatore" instead of "aiutarti" or "aiutarla"
+   - Keep the same register throughout the page, including notes and callouts:
+     do not switch to a more formal or more informal tone inside a note.
+   - Translate headings as noun phrases, not as bare infinitives.
+     For example: "Testing" as a heading => "Test" or "Collaudo del software",
+     never "Testare".
 
 3. Code blocks:
 
@@ -43,7 +48,19 @@ Ensure that the translation is accurate, preserves technical terminology, and fo
    - "Browser compatibility" => "Compatibilità del browser"
    - "Guide" => "Guida"
    - "How to" => "Come fare"
-   - "Command line" => "riga di comando"
+   - "Command line" => "riga di comando" (never "linea di comando")
+   - "Testing" (the activity or section) => "test" or "collaudo del software",
+     depending on context; never the bare infinitive "testare" as a heading.
+     For the verb, conjugate it or use "fare test": "testing your code" =>
+     "testare il codice" or "fare test sul codice".
+   - "Accessibility" => "accessibilità"
+   - "Deprecated" => "deprecato"
+   - "Fallback" => keep "fallback"
+   - "Framework" => keep "framework"
+   - "Layout" => keep "layout"
+   - "Rendering" => keep "rendering"
+   - "Viewport" => keep "viewport"
+   - "Console" => keep "console" (e.g. "console JavaScript")
 
 # Translation Scope
 
